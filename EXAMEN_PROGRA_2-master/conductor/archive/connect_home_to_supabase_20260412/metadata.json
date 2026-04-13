@@ -1,0 +1,8 @@
+{
+  "track_id": "connect_home_to_supabase_20260412",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-04-12T00:00:00Z",
+  "updated_at": "2026-04-12T00:00:00Z",
+  "description": "Connect the Home page to Supabase for dynamic data fetching (Featured, Recent, Categories, Testimonials)."
+}

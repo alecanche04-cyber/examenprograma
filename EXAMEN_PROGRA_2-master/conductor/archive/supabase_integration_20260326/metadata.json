@@ -1,0 +1,8 @@
+{
+  "track_id": "supabase_integration_20260326",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-03-26T10:00:00Z",
+  "updated_at": "2026-03-26T10:00:00Z",
+  "description": "Utiliza la configuración que se encuentra en el archivo .env.local para establecer la conexión con el proveedor de base de datos de supabase, vamos a utilizar el método de conexión \"App Framework\" con NEXT.js el archivo ya .env.local ya cuenta con las variables de entorno necesarias para realizar la conexión. También utiliza el archivo env.local para vincular el mcp de supabase para realizar las operaciones de migración el archivo tiene la información necezaria para realizar la vinculación. Es necesario que analices los archivos prd/resources/home_discover_screen/screen.png y el archivo prd/resources/property_details_screen, para obtener la información completa de las propiedades que se almacenan en el sitio, las propiedades tienen más de una imagen, asegurate de que todas tengan al menos 5 imagenes, debes considerar la información de la geolocalización y las amenidades con las que cuentan las propiedades; incluye una columna para almacenar un valor SLUG que nos ayude a configurar la navegación amigable al detalle de las propiedades. El archivo env.local ya existe y tiene todos los valores necesaríos, asegurate de que al menos tengamos 30 propiedades semilla"
+}

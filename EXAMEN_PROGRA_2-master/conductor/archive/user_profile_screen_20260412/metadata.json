@@ -1,0 +1,8 @@
+{
+  "track_id": "user_profile_screen_20260412",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-04-12T00:00:00Z",
+  "updated_at": "2026-04-12T00:00:00Z",
+  "description": "Implement User Profile screen showing user data, saved properties, and preferences."
+}

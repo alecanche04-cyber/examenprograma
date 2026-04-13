@@ -1,0 +1,8 @@
+{
+  "track_id": "favorites_list_screen_20260323",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-03-23T10:00:00Z",
+  "updated_at": "2026-03-23T10:00:00Z",
+  "description": "Implement the Favorites List Screen as a standalone page using mock data, following the approved design."
+}

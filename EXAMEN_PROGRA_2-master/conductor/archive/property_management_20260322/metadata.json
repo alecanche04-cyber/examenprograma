@@ -1,0 +1,9 @@
+{
+  "track_id": "property_management_20260322",
+  "title": "Property Management Dashboard",
+  "description": "Implement a high-end property management dashboard for system administrators, including listing management and data integrity tools.",
+  "status": "In Progress",
+  "created_at": "2026-03-22T20:21:00.000Z",
+  "updated_at": "2026-03-22T20:21:00.000Z",
+  "tags": ["admin", "dashboard", "property-management", "shadcn-ui"]
+}

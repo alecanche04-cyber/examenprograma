@@ -1,0 +1,832 @@
+{
+  "categories": [
+    {
+      "name": "House",
+      "slug": "house"
+    },
+    {
+      "name": "Apartment",
+      "slug": "apartment"
+    },
+    {
+      "name": "Villa",
+      "slug": "villa"
+    },
+    {
+      "name": "Penthouse",
+      "slug": "penthouse"
+    }
+  ],
+  "properties": [
+    {
+      "title": "The Glass Pavilion",
+      "description": "An exquisite house located in the heart of Beverly Hills. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 8423359,
+      "status": "Exclusive",
+      "bedrooms": 8,
+      "bathrooms": 6,
+      "area": 311,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p0_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p0_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p0_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p0_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p0_5"
+      ],
+      "amenities": [
+        "Smart Home System",
+        "Tennis Court",
+        "Ocean View",
+        "Wine Cellar",
+        "Chef's Kitchen"
+      ],
+      "latitude": 34.07667135684955,
+      "longitude": -118.39758235818626,
+      "slug": "the-glass-pavilion",
+      "category_slug": "house"
+    },
+    {
+      "title": "Azure Heights Penthouse",
+      "description": "An exquisite apartment located in the heart of Downtown. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 2364406,
+      "status": "New Arrival",
+      "bedrooms": 4,
+      "bathrooms": 3.5,
+      "area": 283,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p1_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p1_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p1_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p1_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p1_5"
+      ],
+      "amenities": [
+        "Chef's Kitchen",
+        "Infinity Pool",
+        "Ocean View",
+        "Smart Home System",
+        "Swimming Pool"
+      ],
+      "latitude": 49.28419158063391,
+      "longitude": -123.12313559672033,
+      "slug": "azure-heights-penthouse",
+      "category_slug": "apartment"
+    },
+    {
+      "title": "Midnight Manor",
+      "description": "An exquisite villa located in the heart of Manhattan. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 3470706,
+      "status": "Sale",
+      "bedrooms": 6,
+      "bathrooms": 3,
+      "area": 571,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p2_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p2_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p2_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p2_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p2_5"
+      ],
+      "amenities": [
+        "Mountain View",
+        "Private Beach Access",
+        "Roof Terrace",
+        "Smart Home System",
+        "Wine Cellar"
+      ],
+      "latitude": 40.787656412773295,
+      "longitude": -73.96746833663684,
+      "slug": "midnight-manor",
+      "category_slug": "villa"
+    },
+    {
+      "title": "Cerulean Sands Villa",
+      "description": "An exquisite penthouse located in the heart of Monaco. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 3897888,
+      "status": "Premium",
+      "bedrooms": 6,
+      "bathrooms": 6.5,
+      "area": 470,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p3_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p3_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p3_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p3_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p3_5"
+      ],
+      "amenities": [
+        "Swimming Pool",
+        "Private Gym",
+        "Wine Cellar",
+        "Roof Terrace",
+        "Infinity Pool"
+      ],
+      "latitude": 43.73902600824002,
+      "longitude": 7.426372458897042,
+      "slug": "cerulean-sands-villa",
+      "category_slug": "penthouse"
+    },
+    {
+      "title": "Summit Peak Lodge",
+      "description": "An exquisite house located in the heart of Santorini. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 11438938,
+      "status": "Exclusive",
+      "bedrooms": 5,
+      "bathrooms": 6,
+      "area": 482,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p4_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p4_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p4_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p4_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p4_5"
+      ],
+      "amenities": [
+        "Private Garden",
+        "Chef's Kitchen",
+        "Wine Cellar",
+        "Mountain View",
+        "Tennis Court"
+      ],
+      "latitude": 36.3907648359062,
+      "longitude": 25.45808615996255,
+      "slug": "summit-peak-lodge",
+      "category_slug": "house"
+    },
+    {
+      "title": "Elysium Estate",
+      "description": "An exquisite apartment located in the heart of Hamptons. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 5954043,
+      "status": "New Arrival",
+      "bedrooms": 6,
+      "bathrooms": 6.5,
+      "area": 339,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p5_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p5_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p5_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p5_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p5_5"
+      ],
+      "amenities": [
+        "Wine Cellar",
+        "Ocean View",
+        "Private Garden",
+        "Private Beach Access",
+        "Spa & Wellness Center"
+      ],
+      "latitude": 40.896768641939076,
+      "longitude": -72.39598184928026,
+      "slug": "elysium-estate",
+      "category_slug": "apartment"
+    },
+    {
+      "title": "The Quartz Residence",
+      "description": "An exquisite villa located in the heart of Bel Air. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 10529573,
+      "status": "Sale",
+      "bedrooms": 3,
+      "bathrooms": 6.5,
+      "area": 977,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p6_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p6_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p6_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p6_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p6_5"
+      ],
+      "amenities": [
+        "Private Garden",
+        "Swimming Pool",
+        "Smart Home System",
+        "Home Cinema",
+        "Private Beach Access"
+      ],
+      "latitude": 34.08258115384509,
+      "longitude": -118.44661664766774,
+      "slug": "the-quartz-residence",
+      "category_slug": "villa"
+    },
+    {
+      "title": "Sapphire Shore Mansion",
+      "description": "An exquisite penthouse located in the heart of Dubai. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 9891841,
+      "status": "Premium",
+      "bedrooms": 7,
+      "bathrooms": 3.5,
+      "area": 355,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p7_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p7_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p7_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p7_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p7_5"
+      ],
+      "amenities": [
+        "Wine Cellar",
+        "Private Garden",
+        "Swimming Pool",
+        "Private Beach Access",
+        "Chef's Kitchen"
+      ],
+      "latitude": 25.204833830985116,
+      "longitude": 55.27076982710343,
+      "slug": "sapphire-shore-mansion",
+      "category_slug": "penthouse"
+    },
+    {
+      "title": "Velvet Valley Estate",
+      "description": "An exquisite house located in the heart of Ibiza. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 10531212,
+      "status": "Exclusive",
+      "bedrooms": 7,
+      "bathrooms": 6,
+      "area": 928,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p8_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p8_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p8_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p8_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p8_5"
+      ],
+      "amenities": [
+        "Private Garden",
+        "24/7 Concierge",
+        "Tennis Court",
+        "Ocean View",
+        "Infinity Pool"
+      ],
+      "latitude": 38.91145950377789,
+      "longitude": 1.4210381751677472,
+      "slug": "velvet-valley-estate",
+      "category_slug": "house"
+    },
+    {
+      "title": "Lumina Lake House",
+      "description": "An exquisite apartment located in the heart of Aspen. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 2754890,
+      "status": "New Arrival",
+      "bedrooms": 5,
+      "bathrooms": 4,
+      "area": 948,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p9_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p9_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p9_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p9_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p9_5"
+      ],
+      "amenities": [
+        "Private Beach Access",
+        "Swimming Pool",
+        "Mountain View",
+        "Private Garden",
+        "24/7 Concierge"
+      ],
+      "latitude": 39.18630375048017,
+      "longitude": -106.81857353664267,
+      "slug": "lumina-lake-house",
+      "category_slug": "apartment"
+    },
+    {
+      "title": "The Grand Atrium",
+      "description": "An exquisite villa located in the heart of Beverly Hills. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 6533234,
+      "status": "Sale",
+      "bedrooms": 6,
+      "bathrooms": 3.5,
+      "area": 848,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p10_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p10_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p10_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p10_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p10_5"
+      ],
+      "amenities": [
+        "Private Beach Access",
+        "Chef's Kitchen",
+        "24/7 Concierge",
+        "Smart Home System",
+        "Tennis Court"
+      ],
+      "latitude": 34.07602038991827,
+      "longitude": -118.40155018399633,
+      "slug": "the-grand-atrium",
+      "category_slug": "villa"
+    },
+    {
+      "title": "Horizon Point Villa",
+      "description": "An exquisite penthouse located in the heart of Downtown. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 11667235,
+      "status": "Premium",
+      "bedrooms": 7,
+      "bathrooms": 6,
+      "area": 261,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p11_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p11_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p11_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p11_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p11_5"
+      ],
+      "amenities": [
+        "Home Cinema",
+        "Swimming Pool",
+        "Private Beach Access",
+        "Mountain View",
+        "Tennis Court"
+      ],
+      "latitude": 49.28608799629601,
+      "longitude": -123.11798536277396,
+      "slug": "horizon-point-villa",
+      "category_slug": "penthouse"
+    },
+    {
+      "title": "Oasis of Serenity",
+      "description": "An exquisite house located in the heart of Manhattan. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 9642556,
+      "status": "Exclusive",
+      "bedrooms": 7,
+      "bathrooms": 6,
+      "area": 940,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p12_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p12_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p12_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p12_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p12_5"
+      ],
+      "amenities": [
+        "Mountain View",
+        "Tennis Court",
+        "Chef's Kitchen",
+        "Smart Home System",
+        "Roof Terrace"
+      ],
+      "latitude": 40.78260558411659,
+      "longitude": -73.9725425134162,
+      "slug": "oasis-of-serenity",
+      "category_slug": "house"
+    },
+    {
+      "title": "Celestial Suite",
+      "description": "An exquisite apartment located in the heart of Monaco. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 3924529,
+      "status": "New Arrival",
+      "bedrooms": 8,
+      "bathrooms": 5,
+      "area": 251,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p13_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p13_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p13_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p13_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p13_5"
+      ],
+      "amenities": [
+        "Swimming Pool",
+        "24/7 Concierge",
+        "Home Cinema",
+        "Smart Home System",
+        "Ocean View"
+      ],
+      "latitude": 43.737118793738134,
+      "longitude": 7.429162726730606,
+      "slug": "celestial-suite",
+      "category_slug": "apartment"
+    },
+    {
+      "title": "Royal Palm Manor",
+      "description": "An exquisite villa located in the heart of Santorini. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 7330858,
+      "status": "Sale",
+      "bedrooms": 5,
+      "bathrooms": 5,
+      "area": 237,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p14_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p14_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p14_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p14_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p14_5"
+      ],
+      "amenities": [
+        "Smart Home System",
+        "Ocean View",
+        "Swimming Pool",
+        "Private Garden",
+        "Chef's Kitchen"
+      ],
+      "latitude": 36.39014715241125,
+      "longitude": 25.46596452510633,
+      "slug": "royal-palm-manor",
+      "category_slug": "villa"
+    },
+    {
+      "title": "Diamond Head Villa",
+      "description": "An exquisite penthouse located in the heart of Hamptons. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 3300417,
+      "status": "Premium",
+      "bedrooms": 3,
+      "bathrooms": 6,
+      "area": 602,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p15_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p15_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p15_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p15_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p15_5"
+      ],
+      "amenities": [
+        "Private Beach Access",
+        "Chef's Kitchen",
+        "Ocean View",
+        "Tennis Court",
+        "24/7 Concierge"
+      ],
+      "latitude": 40.901247791101646,
+      "longitude": -72.40173066561447,
+      "slug": "diamond-head-villa",
+      "category_slug": "penthouse"
+    },
+    {
+      "title": "The Obsidian Loft",
+      "description": "An exquisite house located in the heart of Bel Air. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 6562257,
+      "status": "Exclusive",
+      "bedrooms": 7,
+      "bathrooms": 4,
+      "area": 720,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p16_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p16_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p16_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p16_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p16_5"
+      ],
+      "amenities": [
+        "Smart Home System",
+        "Private Beach Access",
+        "Mountain View",
+        "Infinity Pool",
+        "Private Gym"
+      ],
+      "latitude": 34.08305297649301,
+      "longitude": -118.444738518684,
+      "slug": "the-obsidian-loft",
+      "category_slug": "house"
+    },
+    {
+      "title": "Ivory Isle Retreat",
+      "description": "An exquisite apartment located in the heart of Dubai. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 4695496,
+      "status": "New Arrival",
+      "bedrooms": 4,
+      "bathrooms": 5.5,
+      "area": 327,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p17_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p17_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p17_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p17_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p17_5"
+      ],
+      "amenities": [
+        "Ocean View",
+        "Private Beach Access",
+        "Smart Home System",
+        "Home Cinema",
+        "24/7 Concierge"
+      ],
+      "latitude": 25.201873705256624,
+      "longitude": 55.27279711103957,
+      "slug": "ivory-isle-retreat",
+      "category_slug": "apartment"
+    },
+    {
+      "title": "Golden Gate Estate",
+      "description": "An exquisite villa located in the heart of Ibiza. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 6238141,
+      "status": "Sale",
+      "bedrooms": 7,
+      "bathrooms": 4,
+      "area": 681,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p18_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p18_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p18_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p18_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p18_5"
+      ],
+      "amenities": [
+        "Mountain View",
+        "Chef's Kitchen",
+        "Ocean View",
+        "Private Garden",
+        "Wine Cellar"
+      ],
+      "latitude": 38.90612687473226,
+      "longitude": 1.4188579185617345,
+      "slug": "golden-gate-estate",
+      "category_slug": "villa"
+    },
+    {
+      "title": "Marquee Mansion",
+      "description": "An exquisite penthouse located in the heart of Aspen. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 8318872,
+      "status": "Premium",
+      "bedrooms": 5,
+      "bathrooms": 6,
+      "area": 391,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p19_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p19_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p19_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p19_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p19_5"
+      ],
+      "amenities": [
+        "Spa & Wellness Center",
+        "Tennis Court",
+        "Swimming Pool",
+        "Private Gym",
+        "24/7 Concierge"
+      ],
+      "latitude": 39.189642007347416,
+      "longitude": -106.8165956787045,
+      "slug": "marquee-mansion",
+      "category_slug": "penthouse"
+    },
+    {
+      "title": "Solstice Sanctuary",
+      "description": "An exquisite house located in the heart of Beverly Hills. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 6141975,
+      "status": "Exclusive",
+      "bedrooms": 6,
+      "bathrooms": 3.5,
+      "area": 239,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p20_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p20_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p20_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p20_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p20_5"
+      ],
+      "amenities": [
+        "Mountain View",
+        "Private Garden",
+        "Wine Cellar",
+        "24/7 Concierge",
+        "Smart Home System"
+      ],
+      "latitude": 34.07755802821418,
+      "longitude": -118.4016610526435,
+      "slug": "solstice-sanctuary",
+      "category_slug": "house"
+    },
+    {
+      "title": "Radiant Ridge House",
+      "description": "An exquisite apartment located in the heart of Downtown. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 3327540,
+      "status": "New Arrival",
+      "bedrooms": 5,
+      "bathrooms": 5,
+      "area": 351,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p21_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p21_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p21_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p21_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p21_5"
+      ],
+      "amenities": [
+        "Wine Cellar",
+        "Home Cinema",
+        "Tennis Court",
+        "Private Garden",
+        "Private Beach Access"
+      ],
+      "latitude": 49.278767212284514,
+      "longitude": -123.11882837245842,
+      "slug": "radiant-ridge-house",
+      "category_slug": "apartment"
+    },
+    {
+      "title": "Emerald Bay Estate",
+      "description": "An exquisite villa located in the heart of Manhattan. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 6545749,
+      "status": "Sale",
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "area": 580,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p22_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p22_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p22_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p22_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p22_5"
+      ],
+      "amenities": [
+        "Tennis Court",
+        "Home Cinema",
+        "24/7 Concierge",
+        "Infinity Pool",
+        "Chef's Kitchen"
+      ],
+      "latitude": 40.78173952400216,
+      "longitude": -73.96641218716285,
+      "slug": "emerald-bay-estate",
+      "category_slug": "villa"
+    },
+    {
+      "title": "The Majestic Loft",
+      "description": "An exquisite penthouse located in the heart of Monaco. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 6820957,
+      "status": "Premium",
+      "bedrooms": 7,
+      "bathrooms": 6,
+      "area": 824,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p23_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p23_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p23_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p23_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p23_5"
+      ],
+      "amenities": [
+        "24/7 Concierge",
+        "Home Cinema",
+        "Tennis Court",
+        "Private Garden",
+        "Mountain View"
+      ],
+      "latitude": 43.73729597458404,
+      "longitude": 7.425607430071172,
+      "slug": "the-majestic-loft",
+      "category_slug": "penthouse"
+    },
+    {
+      "title": "Starlight Shores Villa",
+      "description": "An exquisite house located in the heart of Santorini. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 7727315,
+      "status": "Exclusive",
+      "bedrooms": 8,
+      "bathrooms": 3.5,
+      "area": 267,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p24_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p24_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p24_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p24_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p24_5"
+      ],
+      "amenities": [
+        "Infinity Pool",
+        "Smart Home System",
+        "24/7 Concierge",
+        "Swimming Pool",
+        "Spa & Wellness Center"
+      ],
+      "latitude": 36.38832174346561,
+      "longitude": 25.460850452527097,
+      "slug": "starlight-shores-villa",
+      "category_slug": "house"
+    },
+    {
+      "title": "Amber Archway Estate",
+      "description": "An exquisite apartment located in the heart of Hamptons. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 4331387,
+      "status": "New Arrival",
+      "bedrooms": 3,
+      "bathrooms": 5,
+      "area": 456,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p25_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p25_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p25_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p25_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p25_5"
+      ],
+      "amenities": [
+        "24/7 Concierge",
+        "Smart Home System",
+        "Ocean View",
+        "Mountain View",
+        "Tennis Court"
+      ],
+      "latitude": 40.9000814862154,
+      "longitude": -72.40191814243646,
+      "slug": "amber-archway-estate",
+      "category_slug": "apartment"
+    },
+    {
+      "title": "Pearl Peninsula Villa",
+      "description": "An exquisite villa located in the heart of Bel Air. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 8392666,
+      "status": "Sale",
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "area": 411,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p26_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p26_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p26_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p26_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p26_5"
+      ],
+      "amenities": [
+        "Smart Home System",
+        "Mountain View",
+        "Home Cinema",
+        "Roof Terrace",
+        "Wine Cellar"
+      ],
+      "latitude": 34.083948720068804,
+      "longitude": -118.45051589085574,
+      "slug": "pearl-peninsula-villa",
+      "category_slug": "villa"
+    },
+    {
+      "title": "Onyx Orchard Manor",
+      "description": "An exquisite penthouse located in the heart of Dubai. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 9436043,
+      "status": "Premium",
+      "bedrooms": 8,
+      "bathrooms": 3,
+      "area": 473,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p27_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p27_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p27_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p27_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p27_5"
+      ],
+      "amenities": [
+        "Swimming Pool",
+        "Wine Cellar",
+        "Ocean View",
+        "Private Garden",
+        "Tennis Court"
+      ],
+      "latitude": 25.20491446768309,
+      "longitude": 55.268494684421896,
+      "slug": "onyx-orchard-manor",
+      "category_slug": "penthouse"
+    },
+    {
+      "title": "Topaz Terrace Penthouse",
+      "description": "An exquisite house located in the heart of Ibiza. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 4933040,
+      "status": "Exclusive",
+      "bedrooms": 6,
+      "bathrooms": 4.5,
+      "area": 289,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p28_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p28_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p28_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p28_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p28_5"
+      ],
+      "amenities": [
+        "24/7 Concierge",
+        "Infinity Pool",
+        "Private Gym",
+        "Swimming Pool",
+        "Home Cinema"
+      ],
+      "latitude": 38.905251600522114,
+      "longitude": 1.4196947008583047,
+      "slug": "topaz-terrace-penthouse",
+      "category_slug": "house"
+    },
+    {
+      "title": "Coral Cove Retreat",
+      "description": "An exquisite apartment located in the heart of Aspen. This luxurious property features world-class amenities and stunning views, perfect for the most discerning buyers.",
+      "price": 8901285,
+      "status": "New Arrival",
+      "bedrooms": 5,
+      "bathrooms": 4,
+      "area": 552,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80&id=p29_1",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80&id=p29_2",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80&id=p29_3",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80&id=p29_4",
+        "https://images.unsplash.com/photo-1600607687940-c52af036999c?auto=format&fit=crop&w=800&q=80&id=p29_5"
+      ],
+      "amenities": [
+        "Chef's Kitchen",
+        "Infinity Pool",
+        "Smart Home System",
+        "Wine Cellar",
+        "Swimming Pool"
+      ],
+      "latitude": 39.195865983511574,
+      "longitude": -106.82113076070246,
+      "slug": "coral-cove-retreat",
+      "category_slug": "apartment"
+    }
+  ]
+}
